@@ -1,5 +1,7 @@
 # Agent Index MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-listerai-agent-index-10e67e87/badge.svg)](https://www.tensorblock.co/mcp/servers/github-listerai-agent-index-10e67e87)
+
 Find AI agents, MCP servers and public APIs by task. Read-only, no key.
 
 - **Address:** `https://aiagentindex.com/api/mcp`
