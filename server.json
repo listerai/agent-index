@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aiagentindex/agent-index",
+  "title": "Agent Index",
+  "description": "Find AI agents, MCP servers and public APIs by task. Hosted servers are checked to answer.",
+  "version": "1.1.1",
+  "websiteUrl": "https://aiagentindex.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aiagentindex.com/api/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://aiagentindex.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ]
+}

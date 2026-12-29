@@ -1,0 +1,11 @@
+{
+  "name": "agent-index",
+  "version": "1.1.1",
+  "description": "Find AI agents, MCP servers and public APIs by task. Read-only, no key.",
+  "mcpServers": {
+    "agent-index": {
+      "httpUrl": "https://aiagentindex.com/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
